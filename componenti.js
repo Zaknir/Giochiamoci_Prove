@@ -85,7 +85,7 @@ class FooterSito extends HTMLElement {
 
                 <li><b>Associazione Giochiamoci! APS</b></li>
 
-                <li><b>Sede legale:</b> Via Federico de Roberto 5, 20152 Milano (MI)</li>
+                <li><b>Sede legale:</b> Via Federico de Roberto 5, 20157 Milano (MI)</li>
 
 		<li><b>Indirizzo e-mail:</b> <a href="mailto:info@giochiamoci.it">info@giochiamoci.it</a></li>
 
