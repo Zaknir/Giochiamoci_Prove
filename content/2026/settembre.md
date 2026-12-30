@@ -3,7 +3,7 @@ titolo = "Settembre 2026: Un sacco di eventi e Zombicide accessibile"
 data = 2026-09-01
 percorso = "articoli/2026/settembre.html"
 etichetta = "Leggi Settembre 2026"
-titolo_pagina = "Settembre 2026: Un sacco di eventi e Zombicide accessibile | Giochiamoci!"
+titolo_pagina = "Settembre 2026: Un sacco di eventi e Zombicide accessibile"
 descrizione = "Scopri gli eventi di Giochiamoci! a DragonRole, Dungeon Sagra e Torino Play, e il lavoro per rendere Zombicide accessibile con materiali tattili e strumenti digitali."
 +++
 

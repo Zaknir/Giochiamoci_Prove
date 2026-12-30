@@ -3,7 +3,7 @@ titolo = "Luglio 2026: Nuovo sito, ForAllWe e Final Round"
 data = 2026-07-01
 percorso = "articoli/2026/luglio.html"
 etichetta = "Leggi Luglio 2026"
-titolo_pagina = "Luglio 2026: Nuovo sito, ForAllWe e Final Round | Giochiamoci!"
+titolo_pagina = "Luglio 2026: Nuovo sito, ForAllWe e Final Round"
 descrizione = "Giochiamoci! presenta il nuovo sito, la collaborazione con ForAllWe e l'intervista a Final Round su Rhythm Paradise Groove e accessibilità nei videogiochi."
 +++
 

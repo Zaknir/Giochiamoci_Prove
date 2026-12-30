@@ -3,7 +3,7 @@ titolo = "Agosto 2026: Il Richiamo Degli Eterni e una tesi di laurea"
 data = 2026-08-01
 percorso = "articoli/2026/agosto.html"
 etichetta = "Leggi Agosto 2026"
-titolo_pagina = "Agosto 2026: Il Richiamo degli Eterni e una tesi di laurea | Giochiamoci!"
+titolo_pagina = "Agosto 2026: Il Richiamo degli Eterni e una tesi di laurea"
 descrizione = "Scopri le novità di Giochiamoci! di agosto 2026: Il Richiamo degli Eterni, gioco di ruolo accessibile, e una tesi su gioco da tavolo, disabilità e inclusione."
 +++
 

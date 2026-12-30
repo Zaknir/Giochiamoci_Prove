@@ -45,6 +45,9 @@ scriverla anche nel titolo o nel testo.
 
 Sono facoltativi `etichetta` (testo del link nella home), `titolo_pagina`
 (titolo nella scheda del browser) e `descrizione` (meta description).
+Il generatore aggiunge automaticamente ` | Giochiamoci!` al titolo della scheda:
+se si usa `titolo_pagina`, scriverlo senza il nome del sito. Altrimenti viene
+usato il campo `titolo`.
 Il generatore non inserisce un link canonical nelle news, perché la versione di
 test può essere diversa da quella in produzione o non ancora pubblicata.
 I valori testuali TOML vanno tra virgolette doppie; eventuali virgolette doppie

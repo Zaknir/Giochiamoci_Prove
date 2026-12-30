@@ -14,6 +14,7 @@ from markdown_it import MarkdownIt
 
 
 ROOT = Path(__file__).resolve().parents[1]
+SITE_NAME = "Giochiamoci!"
 START = "        <!-- NEWS:INIZIO -->"
 END = "        <!-- NEWS:FINE -->"
 MARKDOWN = MarkdownIt("commonmark", {"html": True})
@@ -76,7 +77,7 @@ def article_html(metadata, tokens):
     path = PurePosixPath(metadata["percorso"])
     prefix = "../" * len(path.parent.parts)
     title = escape(metadata["titolo"], quote=False)
-    page_title = escape(metadata.get("titolo_pagina", metadata["titolo"]), quote=False)
+    page_title = escape(f'{metadata.get("titolo_pagina", metadata["titolo"])} | {SITE_NAME}', quote=False)
     head = [
         "<!DOCTYPE html>",
         '<html lang="it">',
@@ -84,7 +85,7 @@ def article_html(metadata, tokens):
         '    <meta charset="UTF-8">',
         '    <meta name="viewport" content="width=device-width, initial-scale=1.0">',
         f'    <link rel="stylesheet" href="{prefix}style.css">',
-        f'    <script src="{prefix}componenti.js?v=2.1" defer></script>',
+        f'    <script src="{prefix}componenti.js?v=2.2" defer></script>',
         f"    <title>{page_title}</title>",
     ]
     if metadata.get("descrizione"):
